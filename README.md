@@ -1,4 +1,4 @@
-SUNBOT AGRI – Smart Agriculture Monitoring System
+SUNBOT AGRI – Smart Soil Health Monitoring System
 
 SUNBOT AGRI is a smart agriculture project developed to support efficient soil health and condition monitoring through electronic hardware and IoT technology.
 1. Designed the hardware circuit layout for integrating the various electronic components.
